@@ -4,14 +4,14 @@
 
 ## 主要维护者
 
-- **SUNNYEUNG** (@Sunnyeung369) - 项目创建者和主要维护者
+- **LYmmt369** (@LYmmt369) - 项目创建者和主要维护者
 
 ## 贡献者
 
 感谢所有为本项目做出贡献的人！
 
-<a href="https://github.com/Sunnyeung369/human-first-agent-writing/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Sunnyeung369/human-first-agent-writing" />
+<a href="https://github.com/LYmmt369/human-first-agent-writing/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=LYmmt369/human-first-agent-writing" />
 </a>
 
 ## 特别感谢

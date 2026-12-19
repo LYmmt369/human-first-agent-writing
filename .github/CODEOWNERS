@@ -1,16 +1,16 @@
 # Code Owners
 
 # 本仓库的所有者自动批准所有更改
-* @Sunnyeung369
+* @LYmmt369
 
 # SKILL.md 核心文件需要维护者批准
-SKILL.md @Sunnyeung369
+SKILL.md @LYmmt369
 
 # GitHub Actions 工作流需要维护者批准
-.github/workflows/* @Sunnyeung369
+.github/workflows/* @LYmmt369
 
 # 文档更改可以由任何人审查
-*.md @Sunnyeung369
+*.md @LYmmt369
 
 # 示例文件
-examples/* @Sunnyeung369
+examples/* @LYmmt369

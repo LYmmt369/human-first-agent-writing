@@ -348,7 +348,7 @@ claude
 # 标准模式（2-3小时）
 > [Chief] 完整流程创作
 
-# 快速模式（1小时）
+# 快速模式（耗时取决于任务和宿主能力）
 > [task:writing] 快速撰写
 > [task:editing] 简要优化
 ```
@@ -411,7 +411,7 @@ claude
 
 ---
 
-**需要帮助？** 查看 [Issues](https://github.com/Sunnyeung369/human-first-agent-writing/issues) 或 [Discussions](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
+**需要帮助？** 查看 [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues) 或 [Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions)
 
 ---
 
