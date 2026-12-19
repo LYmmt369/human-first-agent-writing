@@ -59,6 +59,9 @@ jobs:
 
         echo "✅ All required files present!"
 
+    - name: Docs consistency check
+      run: python3 scripts/check_docs.py
+
   lint-markdown:
     runs-on: ubuntu-latest
     name: Lint Markdown
