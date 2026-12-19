@@ -2,7 +2,13 @@
 
 > 路线图是方向清单，不是发布日期承诺。当前优先收集真实使用反馈，再决定实现顺序。
 
-## 📍 版本 1.1.0 (当前版本)
+## 📍 版本 1.2.0 (当前版本)
+
+- ✅ AI 生成内容标识合规指引
+- ✅ 账号链接与版本口径统一、英文 README 扩充
+- ✅ 文档一致性检查脚本
+
+## 版本 1.1.0
 
 ### 已完成 ✅
 - ✅ 6 个核心 Agent 实现
@@ -31,7 +37,7 @@
 
 ---
 
-## 🚧 版本 1.1.0 (计划中)
+## 🚧 后续版本 (计划中)
 
 优先级：高；时间根据反馈决定
 
@@ -163,9 +169,9 @@
 
 我们重视社区反馈！帮助我们确定功能优先级：
 
-- 📊 [功能投票](https://github.com/Sunnyeung369/human-first-agent-writing/discussions/categories/ideas)
-- 💬 [讨论区](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
-- 🗳️ [功能讨论](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
+- 📊 [功能投票](https://github.com/LYmmt369/human-first-agent-writing/discussions/categories/ideas)
+- 💬 [讨论区](https://github.com/LYmmt369/human-first-agent-writing/discussions)
+- 🗳️ [功能讨论](https://github.com/LYmmt369/human-first-agent-writing/discussions)
 
 ---
 
@@ -174,7 +180,8 @@
 | 版本 | 预计发布 | 状态 |
 |------|---------|------|
 | 1.0.0 | 历史版本 | ✅ 已发布 |
-| 1.1.0 | 当前版本 | ✅ 已发布 |
+| 1.1.0 | 历史版本 | ✅ 已发布 |
+| 1.2.0 | 当前版本 | ✅ 已发布 |
 | 2.0.0 | 待评估 | 🔮 规划中 |
 
 **注意**: 时间表可能会根据实际情况调整。
@@ -185,7 +192,7 @@
 
 我们欢迎社区贡献！如果你想帮助实现某个功能：
 
-1. 查看 [Issues](https://github.com/Sunnyeung369/human-first-agent-writing/issues)
+1. 查看 [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues)
 2. 选择你想实现的功能
 3. 创建分支并开始开发
 4. 提交 Pull Request
@@ -199,9 +206,9 @@
 
 你有想法或建议吗？
 
-- 💡 **功能建议**: [创建 Issue](https://github.com/Sunnyeung369/human-first-agent-writing/issues/new?template=feature_request.md)
-- 💬 **一般讨论**: [GitHub Discussions](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
-- 📧 **邮件**: Sunnyeung369@users.noreply.github.com
+- 💡 **功能建议**: [创建 Issue](https://github.com/LYmmt369/human-first-agent-writing/issues/new?template=feature_request.md)
+- 💬 **一般讨论**: [GitHub Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions)
+- 📧 **邮件**: LYmmt369@users.noreply.github.com
 
 ---
 
@@ -209,8 +216,8 @@
 
 感谢所有贡献者的努力！
 
-<a href="https://github.com/Sunnyeung369/human-first-agent-writing/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Sunnyeung369/human-first-agent-writing" />
+<a href="https://github.com/LYmmt369/human-first-agent-writing/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=LYmmt369/human-first-agent-writing" />
 </a>
 
 ---
@@ -219,4 +226,4 @@
 
 ---
 
-*最后更新: 2026-09-15*
+*最后更新: 2026-12-19*

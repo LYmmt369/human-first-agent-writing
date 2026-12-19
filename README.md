@@ -2,10 +2,10 @@
 
 # 🤖 Human-First Agent Writing
 
-[![License](https://img.shields.io/github/license/Sunnyeung369/human-first-agent-writing?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/github/license/LYmmt369/human-first-agent-writing?style=flat-square)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude_Code-Compatible-purple?style=flat-square&logo=anthropic)](https://claude.com/claude-code)
-[![GitHub Stars](https://img.shields.io/github/stars/Sunnyeung369/human-first-agent-writing?style=flat-square)](https://github.com/Sunnyeung369/human-first-agent-writing/stargazers)
-[![GitHub Issues](https://img.shields.io/github/issues/Sunnyeung369/human-first-agent-writing?style=flat-square)](https://github.com/Sunnyeung369/human-first-agent-writing/issues)
+[![GitHub Stars](https://img.shields.io/github/stars/LYmmt369/human-first-agent-writing?style=flat-square)](https://github.com/LYmmt369/human-first-agent-writing/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/LYmmt369/human-first-agent-writing?style=flat-square)](https://github.com/LYmmt369/human-first-agent-writing/issues)
 
 **🎯 A practical multi-agent writing workflow for research, drafting, editing, and fact-checking.**
 
@@ -79,7 +79,7 @@
 #### 方式 2️⃣: 指定特定 Agent（推荐用于单一任务）
 
 ```bash
-[@researcher] 研究 2024 年 AI 发展趋势
+[@researcher] 研究当前 AI 发展趋势
 [@writer] 基于研究结果撰写文章
 [@editor] 审查并优化文章结构
 [@fact-checker] 验证所有技术细节
@@ -118,7 +118,7 @@
 cd ~/.claude/skills
 
 # 克隆仓库
-     git clone https://github.com/Sunnyeung369/human-first-agent-writing.git
+     git clone https://github.com/LYmmt369/human-first-agent-writing.git
 
 # 验证安装
      ls human-first-agent-writing/SKILL.md  # 应该显示文件存在
@@ -129,7 +129,7 @@ cd ~/.claude/skills
 <details>
 <summary><b>方式 2: 手动下载</b></summary>
 
-1. 访问 [Releases](https://github.com/Sunnyeung369/human-first-agent-writing/releases) 页面
+1. 访问 [Releases](https://github.com/LYmmt369/human-first-agent-writing/releases) 页面
 2. 下载最新版本的 ZIP 文件
 3. 解压到 `~/.claude/skills/` 目录
    4. 确保文件夹名为 `human-first-agent-writing`
@@ -221,7 +221,7 @@ Phase 4: 最终输出
 > [task:editing] 优化文档结构和表达
 > [task:fact-check] 验证技术参数
 
-# 1 小时内完成
+# 耗时取决于任务和宿主能力
 ```
 
 ---
@@ -374,8 +374,12 @@ human-first-agent-writing/
 │   ├── PULL_REQUEST_TEMPLATE.md  # PR 模板
 │   └── dependabot.yml      # 依赖更新
 ├── examples/               # 使用示例
-│   ├── simple_usage.md
-│   └── advanced_workflows.md
+│   ├── 30-second-demo.md
+│   ├── usage_examples.md
+│   └── before-after/
+│       └── human-voice-example.md
+├── scripts/
+│   └── check_docs.py       # 链接/旧账号名/版本一致性检查
 ├── SKILL.md                # SKILL 配置文件（核心）
 ├── README.md               # 项目说明（本文件）
 ├── README_EN.md            # 英文版说明
@@ -392,25 +396,52 @@ human-first-agent-writing/
 
 - ✅ **低门槛**：无需复杂配置即可开始尝试
 - ✅ **Claude Code 原生**：完美集成 SKILL 系统
-- ✅ **灵活协作**：可与其他 51+ SKILL 配合
+- ✅ **灵活协作**：可与其他 SKILL 配合
 - ✅ **结构化流程**：规范的工作流程和质量保证
 - ✅ **多重验证**：3 层质量检查机制
 - ✅ **完整文档**：详细的使用指南和示例
-- ✅ **持续更新**：活跃维护和功能迭代
+- ✅ **维护状态**：按真实反馈迭代，不承诺更新频率
 - ✅ **社区支持**：欢迎贡献和反馈
+
+---
+
+## 发布前合规：AI 生成内容标识
+
+去 AI 腔是写作质量问题；AI 生成内容标识是发布义务问题，两件事分开处理，互不替代。
+
+自 2025-09-01 起，中国《人工智能生成合成内容标识办法》施行，AI 生成或合成的文本、图片、音视频在发布时应按规定添加显式或隐式标识。各平台也已落地各自的声明入口，例如抖音、视频号、小红书在发布页提供 AI 生成相关声明选项，未声明可能被平台补充提示或限制分发；YouTube、TikTok 对逼真的 AI 生成内容要求披露。
+
+使用本 Skill 时：
+
+- 成稿交付时，Chief 应提醒发布者：这篇内容由 AI 参与生成，发布前请按所在平台的声明入口如实标识。
+- 具体选哪一项声明、标识放在什么位置，以平台当时的规则和发布页选项为准；规则会变，发布前以平台最新提示核对。
+- 本项目不提供规避标识、绕过平台检测或冒充真人原创的做法。把文字改得自然，不等于可以不标识。
+- 最终是否标识、如何标识，由发布者决定并承担相应责任；本节是合规提醒，不是法律意见。
+
+与 [viral-content-generator](https://github.com/LYmmt369/viral-content-generator) 的分工：本项目是通用多角色写作工作流加 Human Voice 协议，负责把内容写清楚、写得像人；viral-content-generator 负责材料成稿、精准改稿与平台发布环节。两者合规口径一致：如实呈现声明选项，建议按规则标识。
 
 ---
 
 ## 📈 路线图
 
-### v1.0 (当前版本) ✅
+### v1.2.0 (当前版本) ✅
+- ✅ AI 生成内容标识合规指引
+- ✅ 账号链接与版本口径统一
+- ✅ 英文 README 扩充
+- ✅ 文档一致性检查脚本
+
+### v1.1 ✅
+- ✅ Human Voice 协议
+- ✅ 可复制演示与反馈规范
+
+### v1.0 ✅
 - ✅ 6 个核心 Agent
 - ✅ 三种使用方式
 - ✅ 完整工作流程
 - ✅ 质量检查机制
 - ✅ 详细文档
 
-### v1.1 (计划中) 🚧
+### 后续 (计划中) 🚧
 - ⏳ 添加 Agent 性能统计
 - ⏳ 支持自定义 Agent
 - ⏳ 添加更多任务分类
@@ -442,8 +473,8 @@ human-first-agent-writing/
 
 感谢所有贡献者！
 
-<a href="https://github.com/Sunnyeung369/human-first-agent-writing/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Sunnyeung369/human-first-agent-writing" />
+<a href="https://github.com/LYmmt369/human-first-agent-writing/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=LYmmt369/human-first-agent-writing" />
 </a>
 
 ---
@@ -453,7 +484,7 @@ human-first-agent-writing/
 本项目基于 [MIT License](LICENSE) 开源
 
 ```
-Copyright (c) 2026 SUNNYEUNG
+Copyright (c) 2026 LYmmt369
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -473,10 +504,10 @@ in the Software without restriction...
 
 ## 📮 联系方式
 
-- **作者**: [SUNNYEUNG](https://github.com/Sunnyeung369)
-- **项目主页**: [https://github.com/Sunnyeung369/human-first-agent-writing](https://github.com/Sunnyeung369/human-first-agent-writing)
-- **问题反馈**: [Issues](https://github.com/Sunnyeung369/human-first-agent-writing/issues)
-- **功能建议**: [Discussions](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
+- **作者**: [LYmmt369](https://github.com/LYmmt369)
+- **项目主页**: [https://github.com/LYmmt369/human-first-agent-writing](https://github.com/LYmmt369/human-first-agent-writing)
+- **问题反馈**: [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues)
+- **功能建议**: [Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions)
 
 ---
 
@@ -490,7 +521,7 @@ in the Software without restriction...
 
 <div align="center">
 
-**Made with ❤️ by [SUNNYEUNG](https://github.com/Sunnyeung369)**
+**Made with ❤️ by [LYmmt369](https://github.com/LYmmt369)**
 
 **基于 [newtype-profile](https://github.com/newtype-01/newtype-profile) 架构**
 

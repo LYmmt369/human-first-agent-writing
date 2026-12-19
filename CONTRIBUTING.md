@@ -43,7 +43,7 @@
 
 ### 报告 Bug
 
-1. 检查 [Issues](https://github.com/Sunnyeung369/human-first-agent-writing/issues) 确保问题未被报告
+1. 检查 [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues) 确保问题未被报告
 2. 如果没有，创建新的 Issue
 3. 使用 Bug Report 模板填写信息
 4. 提供清晰的标题和详细描述
@@ -51,7 +51,7 @@
 
 ### 提出新功能
 
-1. 先在 [Discussions](https://github.com/Sunnyeung369/human-first-agent-writing/discussions) 讨论
+1. 先在 [Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions) 讨论
 2. 说明功能的使用场景和价值
 3. 考虑是否适合本项目
 4. 创建 Feature Request Issue
@@ -81,10 +81,10 @@
 ```bash
 # 1. Fork 并克隆仓库
 git clone https://github.com/YOUR_USERNAME/human-first-agent-writing.git
-cd ai-agent-team
+cd human-first-agent-writing
 
 # 2. 添加上游远程仓库
-git remote add upstream https://github.com/Sunnyeung369/human-first-agent-writing.git
+git remote add upstream https://github.com/LYmmt369/human-first-agent-writing.git
 
 # 3. 创建特性分支
 git checkout -b feature/your-feature-name
@@ -156,7 +156,7 @@ git checkout -b feature/your-feature-name
 ```yaml
 ---
 name: skill-name
-version: "1.1.0"
+version: "1.2.0"
 description: "清晰简洁的描述"
 user-invocable: true
 ---
@@ -397,10 +397,10 @@ MAJOR.MINOR.PATCH
 
 ## 获得帮助
 
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/Sunnyeung369/human-first-agent-writing/discussions)
-- 🐛 **Bug 报告**: [Issues](https://github.com/Sunnyeung369/human-first-agent-writing/issues)
-- 💡 **功能建议**: [Feature Requests](https://github.com/Sunnyeung369/human-first-agent-writing/issues)
-- 📧 **邮件**: Sunnyeung369@users.noreply.github.com
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions)
+- 🐛 **Bug 报告**: [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues)
+- 💡 **功能建议**: [Feature Requests](https://github.com/LYmmt369/human-first-agent-writing/issues)
+- 📧 **邮件**: LYmmt369@users.noreply.github.com
 
 ---
 
@@ -414,8 +414,8 @@ MAJOR.MINOR.PATCH
 
 感谢所有贡献者！
 
-<a href="https://github.com/Sunnyeung369/human-first-agent-writing/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=Sunnyeung369/human-first-agent-writing" />
+<a href="https://github.com/LYmmt369/human-first-agent-writing/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=LYmmt369/human-first-agent-writing" />
 </a>
 
 ---

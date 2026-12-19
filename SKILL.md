@@ -1,13 +1,13 @@
 ---
 name: ai-agent-team-human-voice
-version: "1.1.0"
+version: "1.2.0"
 description: "AI Agent Team · Human Voice：可审计的多角色工作流，用研究、写作、编辑和事实核查协作完成内容。默认优先自然、具体、有作者判断的表达，主动减少模板化和 AI 机器味。支持 chief、researcher、writer、editor、fact-checker、archivist 六类角色；并行只表示任务可拆分，实际是否并发由宿主能力决定。"
 user-invocable: true
 ---
 
 # Human-First Agent Writing SKILL
 
-旧称 `ai-agent-team` 仍可作为用户口令；新安装和文档统一使用 `human-first-agent-writing`。本版本加入 Human Voice 协议、可复制演示和反馈记录规范。
+旧称 `ai-agent-team` 仍可作为用户口令；新安装和文档统一使用 `human-first-agent-writing`。本版本加入 AI 生成内容标识合规提醒；Human Voice 协议、可复制演示和反馈记录规范见下文。
 
 ## 概述
 
@@ -72,7 +72,7 @@ Editor 应减少模板痕迹，但不能为了“像人”添加未经证实的�
 
 **调用方式**:
 ```
-[@researcher] 研究一下 AI 在 2024 年的发展趋势
+[@researcher] 研究一下 AI 当前的发展趋势
 ```
 
 ---
@@ -470,12 +470,29 @@ Chief: 我将协调知识管理团队：
 
 1. [Chief] 快速任务分解
 2. [@researcher] 并行收集信息（30分钟）
-3. [@writer] 快速起草（1小时）
+3. [@writer] 快速起草
 4. [@editor] 简要优化（30分钟）
 5. [Chief] 快速审核并输出
 
 总时长：约 2-3 小时
 ```
+
+---
+
+## 发布前合规：AI 生成内容标识
+
+去 AI 腔是写作质量问题；AI 生成内容标识是发布义务问题，两件事分开处理，互不替代。
+
+自 2025-09-01 起，中国《人工智能生成合成内容标识办法》施行，AI 生成或合成的文本、图片、音视频在发布时应按规定添加显式或隐式标识。各平台也已落地各自的声明入口，例如抖音、视频号、小红书在发布页提供 AI 生成相关声明选项，未声明可能被平台补充提示或限制分发；YouTube、TikTok 对逼真的 AI 生成内容要求披露。
+
+使用本 Skill 时：
+
+- 成稿交付时，Chief 应提醒发布者：这篇内容由 AI 参与生成，发布前请按所在平台的声明入口如实标识。
+- 具体选哪一项声明、标识放在什么位置，以平台当时的规则和发布页选项为准；规则会变，发布前以平台最新提示核对。
+- 本项目不提供规避标识、绕过平台检测或冒充真人原创的做法。把文字改得自然，不等于可以不标识。
+- 最终是否标识、如何标识，由发布者决定并承担相应责任；本节是合规提醒，不是法律意见。
+
+与 [viral-content-generator](https://github.com/LYmmt369/viral-content-generator) 的分工：本项目是通用多角色写作工作流加 Human Voice 协议，负责把内容写清楚、写得像人；viral-content-generator 负责材料成稿、精准改稿与平台发布环节。两者合规口径一致：如实呈现声明选项，建议按规则标识。
 
 ---
 
@@ -524,6 +541,6 @@ AI Agent Team SKILL 提供了一个简化版的 newtype-profile 架构：
 
 ---
 
-**版本**: 1.1.0
-**最后更新**: 2026-09-15
-**维护者**: SUNNYEUNG
+**版本**: 1.2.0
+**最后更新**: 2026-12-19
+**维护者**: LYmmt369
