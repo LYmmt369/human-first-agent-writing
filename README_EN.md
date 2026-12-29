@@ -8,7 +8,9 @@ Current version: 1.2.0. [简体中文 README](README.md)
 
 ## Try it in 30 seconds
 
-Open [the demo](examples/30-second-demo.md), copy the prompt, and give it to an agent host that supports custom skills. Or start directly:
+To try it in a browser without cloning locally, [run Human-First Agent Writing online](https://socialistic.ai/en/skill/human-first-agent-writing-5bbeae?utm_source=github&utm_medium=readme&utm_campaign=20261220-trendy-video-script-tools&utm_content=hyperlink) (no API key or local setup required).
+
+For local use, open [the demo](examples/30-second-demo.md), copy the prompt, and give it to an agent host that supports custom skills. Or start directly:
 
 ```text
 [Chief] Write a competitor analysis for small-team founders. First list the facts that need checking, then give a draft with clear trade-offs; no empty industry jargon.
