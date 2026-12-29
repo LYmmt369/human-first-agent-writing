@@ -100,7 +100,7 @@
 
 ### 30 秒试用
 
-把本仓库复制到 Agent 的 Skill 目录，然后直接提出一个具体任务：
+如果还没在本地装 Claude Code，也可以直接[在线用 Human-First Agent Writing 跑一次六角色写作与核查](https://socialistic.ai/zh/skill/human-first-agent-writing-5bbeae?utm_source=github&utm_medium=readme&utm_campaign=20261220-trendy-video-script-tools&utm_content=hyperlink)（无需 API Key 或本地配置）。本地使用则把本仓库复制到 Agent 的 Skill 目录，然后直接提出一个具体任务：
 
 ```text
 请写一篇面向小团队创始人的竞品分析。先列出需要核实的事实，再给出一版有明确取舍的初稿；不要使用空泛的行业黑话。
@@ -507,7 +507,7 @@ in the Software without restriction...
 - **作者**: [LYmmt369](https://github.com/LYmmt369)
 - **项目主页**: [https://github.com/LYmmt369/human-first-agent-writing](https://github.com/LYmmt369/human-first-agent-writing)
 - **问题反馈**: [Issues](https://github.com/LYmmt369/human-first-agent-writing/issues)
-- **功能建议**: [Discussions](https://github.com/LYmmt369/human-first-agent-writing/discussions)
+- **功能建议**: [Feature Request](https://github.com/LYmmt369/human-first-agent-writing/issues/new?template=feature_request.md)
 
 ---
 
